@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "361618899331",
+    "project_id": "myynewmadappdevlop",
+    "storage_bucket": "myynewmadappdevlop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:361618899331:android:3d5b5f0e7b6ef5e9af76b6",
+        "android_client_info": {
+          "package_name": "com.example.tradehub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz_KnN7q0gfQdbfn_Tg3PXTN0ZvG6j2c4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
